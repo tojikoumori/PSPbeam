@@ -10,13 +10,15 @@ _PSPbeam is an independently maintained continuation and modification of PSPdisp
 
 <img width="480" height="272" alt="pspdisp_0004" src="https://github.com/user-attachments/assets/f50b5fd4-c43f-4b00-adf5-fb0cbb56c986" />
 
+_note: video captures are currently low quality and play at an high speed_
+
 - **PSP Color controls** (Saturation, contrast, brightness, red gain, green gain, blue gain) - you can now adjust the colors as you like
 
 - **Mouse coordinate accuracy fix** (allows the PSP to accurately reflect the PC's mouse position)
 
 - **No screen tearing**
 
-- **4410 Hz Audio fix**: audio now plays better at the highest rate - **still needs polishing**
+- Audio fix for all rates - **wip**
 
 - **PSP button responsiveness improved**
 
