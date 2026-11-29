@@ -30,7 +30,7 @@ _note: video captures are currently low quality and play at an high speed_
 
 [USB mode in windows 11 tutorial](https://www.reddit.com/r/PSP/comments/1fsldjm/pspdisp_usb_mode_windows_11_solution/)
 
-**PSP:** 2/9 - Picture: Saturation 100% / Contrast: 115% / Brightness: -10% 
+**PSP:** 2/9 - Picture: Saturation 100% / Contrast: 105% / Brightness: -10% 
 
 Change PC settings: Quality > No compression 
 
