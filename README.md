@@ -18,7 +18,9 @@ _note: video captures are currently low quality and play at an high speed_
 
 - **No screen tearing**
 
-- Audio fix for all rates - **wip**
+- Audio fix **wip**
+
+- Improved streaming over WLAN 
 
 - **PSP button responsiveness improved**
 
